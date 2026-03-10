@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orientation</title>
+    <style>
+        video{
+            height: auto;
+            width: 100%;
+        }
+
+        .video1{
+            display: block;
+        }
+
+        .video2{
+            display: none;
+        }
+
+        @media(orientation: portrait){
+            .video1{
+                display: none;
+            }
+
+            .video2{
+                display: block;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <video class="video1" src="Japan.mp4" autoplay loop  muted></video>
+    <video class="video2" src="day.mp4"  autoplay loop muted></video>
+</body>
+</html>

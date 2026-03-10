@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Themes</title>
+    <style>
+
+
+        h1{
+            position: absolute;
+        }
+        video{
+            height: auto;
+            width: 100%;
+        }
+
+        .day{
+            display: block;
+        }
+
+        .night{
+            display: none;
+        }
+
+
+        @media(prefers-color-scheme: dark){
+            .day{
+                display: none;
+            }
+
+            .night{
+                display: block;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <h1 class="day">It's a Day</h1>
+    <h1 class="night">It's Night</h1>
+    <video class="day" src="day.mp4" autoplay loop muted></video>
+    <video  class="night"  src="night.mp4" autoplay loop muted></video>
+
+</body>
+</html>
